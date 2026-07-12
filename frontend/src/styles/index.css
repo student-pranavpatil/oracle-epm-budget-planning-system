@@ -1,0 +1,27 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:    #1F3864;
+  --navy-lt: #2c4f8c;
+  --green:   #2ecc71;
+  --amber:   #f39c12;
+  --red:     #e74c3c;
+  --purple:  #9b59b6;
+  --bg:      #f4f6fb;
+  --card:    #ffffff;
+  --border:  #e4e8f0;
+  --text:    #2d3748;
+  --sub:     #718096;
+  --shadow:  0 2px 12px rgba(31,56,100,0.08);
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #c5cfe0; border-radius: 3px; }

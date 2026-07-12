@@ -1,0 +1,9 @@
+.rag-card .rag-row {
+  display: flex;
+  gap: 16px;
+  margin: 8px 0 4px;
+}
+.rag { font-size: 15px; font-weight: 700; }
+.rag.green  { color: var(--green); }
+.rag.amber  { color: var(--amber); }
+.rag.red    { color: var(--red);   }
